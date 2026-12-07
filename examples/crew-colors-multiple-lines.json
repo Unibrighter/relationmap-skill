@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Crew of the Meridian",
+    "subtitle": "Original cast, for testing",
+    "version": "1.2",
+    "settings": { "nodeRadius": 28 }
+  },
+  "nodes": [
+    { "id": "kai", "name": "Kai Okoro", "subtitle": "Captain", "color": "#D63031", "radius": 42, "groups": ["crew"], "tags": ["pov"] },
+    { "id": "mira", "name": "Mira Vance", "subtitle": "Pilot", "color": "#0984E3", "groups": ["crew"] },
+    { "id": "elise", "name": "Elise Marchetti", "subtitle": "Engineer", "color": "#00B894", "radius": 34, "groups": ["crew"] },
+    { "id": "jun", "name": "Jun Park", "subtitle": "Stowaway", "color": "#E84393" },
+    { "id": "rook", "name": "Rook", "subtitle": "The old captain", "color": "#636E72", "groups": ["ghosts"], "tags": ["deceased"] },
+    { "id": "dax", "name": "Dax Hollis", "subtitle": "Salvage broker", "color": "#FDCB6E" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "kai", "target": "mira", "label": "mentor" },
+    { "id": "e2", "source": "kai", "target": "mira", "label": "rival" },
+    { "id": "e3", "source": "kai", "target": "mira", "label": "cousin" },
+    { "id": "e4", "source": "mira", "target": "elise", "label": "girlfriend", "bidirectional": true },
+    { "id": "e5", "source": "mira", "target": "elise", "label": "business partner" },
+    { "id": "e6", "source": "kai", "target": "rook", "label": "brothers", "bidirectional": true },
+    { "id": "e7", "source": "jun", "target": "kai", "label": "owes a debt to" },
+    { "id": "e8", "source": "rook", "target": "jun", "label": "haunts", "color": "#8E24AA" },
+    { "id": "e9", "source": "dax", "target": "kai", "label": "betrays" },
+    { "id": "e10", "source": "dax", "target": "kai", "label": "uncle" }
+  ],
+  "groups": [
+    { "id": "crew", "name": "Crew", "color": "#26C6DA", "note": "Everyone still aboard." },
+    { "id": "ghosts", "name": "Ghosts", "color": "#90A4AE" }
+  ],
+  "tags": [
+    { "id": "pov", "name": "Point of view", "color": "#FDCB6E" },
+    { "id": "deceased", "name": "Deceased", "color": "#636E72" }
+  ],
+  "customColorRules": [
+    { "keyword": "uncle", "color": "#66BB6A" },
+    { "keyword": "cousin", "color": "#66BB6A" },
+    { "keyword": "owes", "color": "#FF9800" }
+  ]
+}
