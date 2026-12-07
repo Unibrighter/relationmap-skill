@@ -1,0 +1,30 @@
+{
+  "meta": { "title": "Romeo and Juliet characters", "subtitle": "William Shakespeare, c. 1595", "version": "1.2" },
+  "nodes": [
+    { "id": "romeo", "name": "Romeo Montague", "subtitle": "Heir of the Montagues", "groups": ["montagues"] },
+    { "id": "juliet", "name": "Juliet Capulet", "subtitle": "Daughter of the Capulets", "groups": ["capulets"] },
+    { "id": "mercutio", "name": "Mercutio", "subtitle": "Kinsman of the Prince", "groups": ["montagues"] },
+    { "id": "tybalt", "name": "Tybalt", "subtitle": "Juliet's fiery cousin", "groups": ["capulets"] },
+    { "id": "nurse", "name": "The Nurse", "subtitle": "Juliet's confidante", "groups": ["capulets"] },
+    { "id": "friar-laurence", "name": "Friar Laurence", "subtitle": "Franciscan friar" },
+    { "id": "paris", "name": "Count Paris", "subtitle": "Juliet's suitor" },
+    { "id": "benvolio", "name": "Benvolio", "subtitle": "Romeo's cousin", "groups": ["montagues"] }
+  ],
+  "edges": [
+    { "id": "e1", "source": "romeo", "target": "juliet", "label": "in love with", "bidirectional": true },
+    { "id": "e2", "source": "romeo", "target": "tybalt", "label": "enemy", "bidirectional": true },
+    { "id": "e3", "source": "tybalt", "target": "mercutio", "label": "kills" },
+    { "id": "e4", "source": "romeo", "target": "tybalt", "label": "kills" },
+    { "id": "e5", "source": "mercutio", "target": "romeo", "label": "friend", "bidirectional": true },
+    { "id": "e6", "source": "benvolio", "target": "romeo", "label": "friend", "bidirectional": true },
+    { "id": "e7", "source": "nurse", "target": "juliet", "label": "servant" },
+    { "id": "e8", "source": "friar-laurence", "target": "romeo", "label": "mentor" },
+    { "id": "e9", "source": "friar-laurence", "target": "juliet", "label": "mentor" },
+    { "id": "e10", "source": "paris", "target": "juliet", "label": "suitor" },
+    { "id": "e11", "source": "tybalt", "target": "juliet", "label": "cousin" }
+  ],
+  "groups": [
+    { "id": "montagues", "name": "House Montague", "color": "#0984E3" },
+    { "id": "capulets", "name": "House Capulet", "color": "#E17055" }
+  ]
+}
