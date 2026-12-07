@@ -28,7 +28,7 @@ Format reference (read it when this page is not enough; don't use fields that ar
   ],
   "edges": [
     { "id": "e1", "source": "darcy", "target": "elizabeth", "label": "in love with" },
-    { "id": "e2", "source": "darcy", "target": "elizabeth", "label": "rival" },
+    { "id": "e2", "source": "darcy", "target": "elizabeth", "label": "proposes to" },
     { "id": "e3", "source": "jane", "target": "elizabeth", "label": "sisters", "bidirectional": true }
   ],
   "groups": [{ "id": "bennets", "name": "The Bennets", "color": "#00B894" }]
